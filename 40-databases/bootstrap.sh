@@ -1,7 +1,6 @@
 #!/bin/bash
 
 component=$1
-environment=$2
 
 dnf install ansible -y
 LOG_DIR="/var/log/roboshop"
@@ -24,4 +23,4 @@ else
     cd $ANSIBLE_DIR
 fi
 
-ansible-playbook -i inventory.ini -e component=$component environment=$environment main.yaml
+ansible-playbook -i inventory.ini -e component=$component main.yaml
