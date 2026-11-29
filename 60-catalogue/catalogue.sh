@@ -14,7 +14,7 @@ mkdir -p $LOG_DIR
 touch ansible.log
 
 cd $REPO_DIR
-if [ -d $ANSIBLE_DIR ] then;
+if [ -d $ANSIBLE_DIR ]; then
     cd $ANSIBLE_DIR
     git pull
 else
