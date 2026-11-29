@@ -65,7 +65,7 @@ resource "aws_lb_target_group" "catalogue" {
   vpc_id      = local.vpc_id
   deregistration_delay = 600
 
-  health_check = {
+  health_check {
     healthy_threshold = 2
     matcher = "200-299"
     interval = 10
