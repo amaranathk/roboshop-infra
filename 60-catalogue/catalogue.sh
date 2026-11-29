@@ -22,4 +22,4 @@ else
     cd $ANSIBLE_DIR
 fi
 
-ansible-playbook -i inventory.ini -e component=$component env=$environment main.yaml
+ansible-playbook -i inventory.ini -e component=$component -e env=$environment main.yaml
