@@ -9,3 +9,6 @@ variable "environment" {
 variable "domain_name" {
     default = "amaranath.fun"
 }
+variable "zone_id" {
+    default = "Z02447381M2WX5WD68DBZ"
+}

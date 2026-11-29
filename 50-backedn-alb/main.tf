@@ -33,8 +33,8 @@ resource "aws_lb_listener" "backend_alb" {
 
 
 resource "aws_route53_record" "backend_alb" {
-  zone_id = local.zone_id
-  name    = "*.backend_alb.${var.enviornment}.${var.domain_name}" #catalogue.backend_alb.dev.amaranath.fun.
+  zone_id = var.zone_id
+  name    = "*.backend_alb.${var.environment}.${var.domain_name}" #catalogue.backend_alb.dev.amaranath.fun.
   type    = "A"
 
   alias {
